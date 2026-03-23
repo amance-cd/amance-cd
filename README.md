@@ -2,10 +2,10 @@ Je me présente👋
 
 Mes projets :
 
-  - 🎵 [Stats Blender]https://github.amance-cd/Stats-Blender : mon projet personnel principal, qui permet d'obtenir ses statistiques d'écoutes détaillées des plateformes de streaming de musique
-  - 🧬 [Evolutionary computing]https://github.amance-cd/Evolutionary-Computing : algorithme génétique permettant d'observer l'impact des crossovers sur l'impact d'un système évolutif  
-  - 💻 [Simulateur de CPU]https://github.amance-cd/Simulateur-de-CPU : programme permettant de simuler un processeur avec des instructions en assembleur, avec une table de hachage pour la gestion de la mémoire
-  - 🦠 [Simulateur d'écosystème]https://github.amance-cd/Simulateur-ecosysteme :simulation d'un écosystème proie-prédateur sous la forme d'une grille, afin d'observer l'évolution des populations selon les paramètres de survie
+  - [🎵 Stats Blender](https://github.amance-cd/Stats-Blender) : mon projet personnel principal, qui permet d'obtenir ses statistiques d'écoutes détaillées des plateformes de streaming de musique
+  - [🧬 Evolutionary computing](https://github.amance-cd/Evolutionary-Computing) : algorithme génétique permettant d'observer l'impact des crossovers sur l'impact d'un système évolutif  
+  - [💻 Simulateur de CPU](https://github.amance-cd/Simulateur-de-CPU) : programme permettant de simuler un processeur avec des instructions en assembleur, avec une table de hachage pour la gestion de la mémoire
+  - [🦠 Simulateur d'écosystème](https://github.amance-cd/Simulateur-ecosysteme) :simulation d'un écosystème proie-prédateur sous la forme d'une grille, afin d'observer l'évolution des populations selon les paramètres de survie
 
 🧑‍💻 Je travaille actuellement sur :
 
