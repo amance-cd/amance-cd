@@ -1,18 +1,16 @@
-Je me présente👋
+Introducing myself👋
 
-Mes projets :
+I am a student in Artificial Intelligence Master's (AI2D) at Sorbonne University
 
-  - [🎵 Stats Blender](https://github.amance-cd/Stats-Blender) : mon projet personnel principal, qui permet d'obtenir ses statistiques d'écoutes détaillées des plateformes de streaming de musique
-  - [🧬 Evolutionary computing](https://github.amance-cd/Evolutionary-Computing) : algorithme génétique permettant d'observer l'impact des crossovers sur l'impact d'un système évolutif  
-  - [💻 Simulateur de CPU](https://github.amance-cd/Simulateur-de-CPU) : programme permettant de simuler un processeur avec des instructions en assembleur, avec une table de hachage pour la gestion de la mémoire
-  - [🦠 Simulateur d'écosystème](https://github.amance-cd/Simulateur-ecosysteme) : simulation d'un écosystème proie-prédateur sous la forme d'une grille, afin d'observer l'évolution des populations selon les paramètres de survie
+My projects :
 
-🧑‍💻 Je travaille actuellement sur :
+  - Stats Blender](https://github.amance-cd/Stats-Blender) : An app allowing you to access and browse across you personal streaming stats on different music streaming services (Spotify, Apple Music, Deezer)
+  - [Deep Learning](https://github.com/Li-Wei-Pan/DEEP-LEARNING02) : built a model with a CNN to classify cognitive states (rest, maths, motor task, memory working)  
+  - [Evolutionary computing](https://github.amance-cd/Evolutionary-Computing) : genetic algorithm made to track the impact of crossovers on a evolutive system
+  - [CPU Simulator](https://github.amance-cd/Simulateur-de-CPU) : CPU simulator with assembly instructions, with a hash table to manage memory
+  - [Ecosystem Simulation](https://github.amance-cd/Simulateur-ecosysteme) : prey-predator ecosystem simulation on a grid, to track the eovlution of the population depending on survival parameters
 
-  - Un nouveau projet d'algorithme évolutionnaire : implémentation d'un algorithme de recherche locale génétique pour résoudre un problème de coloration de graphe
-  - Des améliorations pour Stats Blender : remplacer l'appli locale par un site web plus facile d'accès, ajout de la compatibilité Apple Music et ajout de nouvelles fonctionnalités de statistiques détaillées
+✉️ Contact me : 
 
-✉️ Me contacter : 
-
-  - mail personnel : amance.celierdennery@gmail.com
-  - mails d'études : a.p.m.celierdennery@students.uu.nl
+  - university : amance.celier_dennery@etu.sorbonne-universite.fr
+  - personal : amance.celierdennery@gmail.com
